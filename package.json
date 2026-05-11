@@ -1,0 +1,16 @@
+{
+  "name": "personal-portfolio",
+  "version": "1.0.0",
+  "description": "Personal Portfolio Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "node --no-deprecation node_modules/http-server/bin/http-server -p 8080 -c-1",
+    "dev": "node --no-deprecation node_modules/http-server/bin/http-server -p 8080"
+  },
+  "keywords": ["portfolio", "personal"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
